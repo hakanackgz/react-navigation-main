@@ -2,6 +2,8 @@
 
 React Native ile iç içe navigasyon yapısını gösteren örnek uygulama.
 
+![Uygulama ekrani](docs/ekran.png)
+
 ## Navigasyon Yapısı
 
 ```
